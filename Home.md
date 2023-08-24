@@ -45,8 +45,40 @@ c. How many bytes from the very beginning of the Ethernet frame does the ARP opc
 
 d. What is the value of the opcode field within the ARP-payload part of the Ethernet frame in which an ARP request is made?
 
+![image](https://github.com/RagulKrishnan21/Understanding_ARP_protocol/assets/140303514/4a189c5d-a182-4dce-8bda-47db00419c24)
+
+e. Does the ARP message contain the IP address of the sender?
+
+![image](https://github.com/RagulKrishnan21/Understanding_ARP_protocol/assets/140303514/5c71e04c-3c34-4dec-ae97-2ee78c8cc858)
+
+f. Where in the ARP request does the “question” appear –the Ethernet address of the machine whose corresponding IP address is being queried?
+
+![image](https://github.com/RagulKrishnan21/Understanding_ARP_protocol/assets/140303514/bea33045-63cb-492c-aa27-c371486cdcd9)
+
+**4.Answer the following questions based on the contents of the ARP Reply packets.**
+
+a.How many bytes from the very beginning of the Ethernet frame does the ARP opcode field begin?
+
+![image](https://github.com/RagulKrishnan21/Understanding_ARP_protocol/assets/140303514/644eb582-2d4f-4fac-8d86-3769b9b58b5d)
+
+b.What is the value of the opcode field within the ARP-payload part of the Ethernet frame in which an ARP response is made?
+
+![image](https://github.com/RagulKrishnan21/Understanding_ARP_protocol/assets/140303514/ce3b779e-14ac-4fc2-b78e-e69aff4c76f0)
+
+c. Where in the ARP message does the “answer” to the earlier ARP request appear –the IP address of the machine having the Ethernet address whose corresponding IP address is being queried?
+
+![image](https://github.com/RagulKrishnan21/Understanding_ARP_protocol/assets/140303514/3621098e-486f-44d4-a567-6ab76e3a6ce3)
+
+d. What are the hexadecimal values for the source and destination addresses in the Ethernet frame containing the ARP reply message?
+
+![image](https://github.com/RagulKrishnan21/Understanding_ARP_protocol/assets/140303514/f9870502-361e-410d-87ce-a79efc056a99)
+
+e. There is yet another computer on this network, as indicated by packet 6 – another ARP request. Why is there no ARP reply (sent in response to the ARP request in packet 6) in the packet trace?
+
+![image](https://github.com/RagulKrishnan21/Understanding_ARP_protocol/assets/140303514/8d19ec15-05d6-4740-b383-8834890e085b)
 
 
+From the above screenshot since our Ip address 192.168.1.105 and arp reply for the packet number 6 is will be sent to 192.168.1.104. So there is no reply from these packet to our system.
 
 
 
